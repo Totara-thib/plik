@@ -1,0 +1,36 @@
+Package: plik-client
+Version: 1.5.2
+Architecture: armhf
+Maintainer: Mathieu Bodjikian <mathieu@bodjikian.fr>
+Installed-Size: 14976
+Conflicts: plik-client
+Filename: pool/main/plik-client_1.5.2_armhf.deb
+Size: 5908722
+MD5sum: e77e7cb6847d2442f93d627d35a98377
+SHA1: 13e3574bbdae70bf950ec0af2232f7f88019eb45
+SHA256: f21ff65ac38da9dc2403787336437e7bab7b48684758fa4657e0d669cfbc4a73
+Section: utils
+Priority: optional
+Homepage: https://github.com/root-gg/plik
+Description: Plik CLI client - Command-line file upload tool.
+ Upload files to a Plik server from the terminal.
+
+Package: plik-server
+Version: 1.5.2
+Architecture: armhf
+Maintainer: Mathieu Bodjikian <mathieu@bodjikian.fr>
+Installed-Size: 237421
+Depends: ca-certificates
+Conflicts: plik-server
+Filename: pool/main/plik-server_1.5.2_armhf.deb
+Size: 92416448
+MD5sum: b8d96588e7e4ede8db90b8d860277d95
+SHA1: 6a64c4da66598a5895598f09fd48cda802c4c379
+SHA256: 0f1ddde4db8d5f690c1e5535def0156c80d4ceb0eaaa2ee111db76a569b8a6bb
+Section: web
+Priority: optional
+Homepage: https://github.com/root-gg/plik
+Description: Plik server - Temporary file upload system.
+ Self-hosted file sharing platform with multi-backend support,
+ web interface, CLI client, and optional authentication.
+

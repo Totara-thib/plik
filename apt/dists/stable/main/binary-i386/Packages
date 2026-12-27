@@ -1,0 +1,36 @@
+Package: plik-client
+Version: 1.5.2
+Architecture: i386
+Maintainer: Mathieu Bodjikian <mathieu@bodjikian.fr>
+Installed-Size: 14832
+Conflicts: plik-client
+Filename: pool/main/plik-client_1.5.2_i386.deb
+Size: 5953224
+MD5sum: 7638b3c30a64fc00620eb308290a3f6f
+SHA1: 441c6581a7ca2c670ef0507b24f8be72be9bcb00
+SHA256: 74a52e051ea0fa7b01ddff44b6da503305947edddd69c27eae98abab754b18f5
+Section: utils
+Priority: optional
+Homepage: https://github.com/root-gg/plik
+Description: Plik CLI client - Command-line file upload tool.
+ Upload files to a Plik server from the terminal.
+
+Package: plik-server
+Version: 1.5.2
+Architecture: i386
+Maintainer: Mathieu Bodjikian <mathieu@bodjikian.fr>
+Installed-Size: 238081
+Depends: ca-certificates
+Conflicts: plik-server
+Filename: pool/main/plik-server_1.5.2_i386.deb
+Size: 92624232
+MD5sum: df55382056ddba9d3924393d45f6fd4f
+SHA1: 1b27677892e0646f499065517e280528de80db07
+SHA256: 700b9269505883d0354c11d6f1b1f746561f683fe2c6328ba67774d5d4e35180
+Section: web
+Priority: optional
+Homepage: https://github.com/root-gg/plik
+Description: Plik server - Temporary file upload system.
+ Self-hosted file sharing platform with multi-backend support,
+ web interface, CLI client, and optional authentication.
+
